@@ -1,0 +1,7 @@
+// commands are executed at powershell //
+
+npm (node package manager) - the default package manager in node.js
+
+npm create vite@latest - 
+
+npm i - used to install (dependencies) 
